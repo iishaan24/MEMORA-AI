@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+python-dotenv
+bcrypt
+pyjwt
+groq
+hindsight-client
+pytest

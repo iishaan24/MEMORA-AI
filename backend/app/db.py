@@ -30,9 +30,12 @@ class Order(Owned, Base):
     product: Mapped[str]
     size: Mapped[str]
     status: Mapped[str]
+<<<<<<< HEAD
     color: Mapped[str] = mapped_column(default="Black")
     total: Mapped[float] = mapped_column(default=0.0)
     payment: Mapped[str] = mapped_column(default="Paid")
+=======
+>>>>>>> 25e46239e8dbb02cbaa6e8d28813d066e1ebe764
 
 class Stock(Base):
     __tablename__ = "stock"
@@ -45,8 +48,11 @@ class Ticket(Owned, Base):
     __tablename__ = "tickets"
     order_id: Mapped[int | None] = mapped_column(ForeignKey("orders.id"))
     issue: Mapped[str]
+<<<<<<< HEAD
     category: Mapped[str] = mapped_column(default="General")
     priority: Mapped[str] = mapped_column(default="Normal")
+=======
+>>>>>>> 25e46239e8dbb02cbaa6e8d28813d066e1ebe764
     status: Mapped[str] = mapped_column(default="Open")
 
 class Action(Owned, Base):  # sensitive actions wait here for confirmation
@@ -60,6 +66,7 @@ class Message(Owned, Base):
     role: Mapped[str]
     text: Mapped[str]
     sentiment: Mapped[str | None]
+<<<<<<< HEAD
     intent: Mapped[str | None]
     urgency: Mapped[str | None]
 
@@ -82,3 +89,5 @@ class ChatRequest(Base):
     key: Mapped[str] = mapped_column(primary_key=True)
     message: Mapped[str]
     response_json: Mapped[str]
+=======
+>>>>>>> 25e46239e8dbb02cbaa6e8d28813d066e1ebe764

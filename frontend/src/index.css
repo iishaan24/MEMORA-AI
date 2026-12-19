@@ -1,5 +1,16 @@
+<<<<<<< HEAD
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root { font-synthesis:none; text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale }
+=======
+@import "tailwindcss";
+body { background:#111630; color:#eeecf8; font-family:"Bricolage Grotesque",sans-serif }
+@layer components {
+  .field { @apply w-full rounded-lg bg-[#1b2145] border border-white/15 px-3 py-2 }
+  .btn { @apply rounded-lg bg-violet-600 hover:bg-violet-500 px-4 py-2 font-semibold disabled:opacity-50 }
+  .panel { @apply rounded-2xl bg-[#1b2145] p-4 }
+  .stitch { @apply border-l-2 border-dashed border-violet-400 pl-4 }
+}
+>>>>>>> 25e46239e8dbb02cbaa6e8d28813d066e1ebe764

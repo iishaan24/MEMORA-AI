@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Local environment and secrets
 .env
 .env.*
@@ -31,3 +32,8 @@ coverage/
 *.log
 .DS_Store
 Thumbs.db
+=======
+.env
+.venv/
+__pycache__/
+>>>>>>> 25e46239e8dbb02cbaa6e8d28813d066e1ebe764
