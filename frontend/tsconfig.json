@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 {
   "files": [],
   "references": [
@@ -6,6 +5,3 @@
     { "path": "./tsconfig.node.json" }
   ]
 }
-=======
-{"compilerOptions":{"target":"ES2022","lib":["ES2022","DOM"],"module":"ESNext","moduleResolution":"bundler","jsx":"react-jsx","strict":true,"noEmit":true,"skipLibCheck":true},"include":["src"]}
->>>>>>> 25e46239e8dbb02cbaa6e8d28813d066e1ebe764

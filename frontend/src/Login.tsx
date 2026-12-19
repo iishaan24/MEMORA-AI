@@ -1,4 +1,4 @@
-import { FormEvent, useState } from "react";
+import { type FormEvent, useState } from "react";
 import { api } from "./api";
 
 export default function Login({ done }: { done: () => void }) {

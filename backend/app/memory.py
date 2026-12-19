@@ -4,11 +4,7 @@ from hindsight_client import Hindsight
 
 @contextmanager
 def client():
-<<<<<<< HEAD
     c = Hindsight(base_url=os.environ["HINDSIGHT_BASE_URL"], api_key=os.environ["HINDSIGHT_API_KEY"], timeout=15.0)
-=======
-    c = Hindsight(base_url=os.environ["HINDSIGHT_BASE_URL"], api_key=os.environ["HINDSIGHT_API_KEY"], timeout=60.0)
->>>>>>> 25e46239e8dbb02cbaa6e8d28813d066e1ebe764
     try:
         yield c
     finally:
